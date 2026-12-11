@@ -91,10 +91,21 @@ def main():
     doc = SRC_HTML.read_text()
     doc = doc.replace("</style>\n</head>", EXTRA_CSS.strip() + "\n</style>\n</head>", 1)
     credits = ["Essences of Jannah — image credits", "",
-               "All photographs are from Unsplash (https://unsplash.com) and used under the Unsplash License",
-               "(https://unsplash.com/license). They are editorial stand-ins, not Jannah's work or client results.", ""]
+               "Photographs were supplied by the site owner as Unsplash downloads, to be used under the Unsplash License",
+               "(https://unsplash.com/license). They are editorial stand-ins, not Jannah's work or client results.",
+               "Where photographer or photo URL says NOT PROVIDED, the source has not been verified yet:",
+               "confirm each one on unsplash.com (and that it is not an Unsplash+ or iStock image) before launch.", ""]
     used_src = set()
+    filled = 0
     for s in man["slots"]:
+        if not s["source"]:
+            if s["kind"] == "thumb":  # keep the row rhythm with an empty placeholder arch
+                anchor = f'aria-label="{s["row"]}"><h4>'
+                assert doc.count(anchor) == 1, anchor
+                doc = doc.replace(anchor, f'aria-label="{s["row"]}" class="has-thumb"><span class="ph thumb t2" aria-hidden="true"></span><h4>')
+            credits += [f"{s['slot']}", "  (placeholder — no photo yet)", ""]
+            continue
+        filled += 1
         if s["source"] in used_src:
             sys.exit(f"duplicate source image: {s['source']}")
         used_src.add(s["source"])
@@ -117,8 +128,8 @@ def main():
                 new += f'<span class="tempcap">{html.escape(s["tempcap"])}</span>'
             doc = doc[:m.start()] + new + doc[m.end():]
         sizes_txt = ", ".join(f"{p.name} ({w}x{h})" for p, w, h in files)
-        credits += [f"{s['slot']}", f"  files: {sizes_txt}", f"  photographer: {s['photographer']}",
-                    f"  photo: {s['url']}", ""]
+        credits += [f"{s['slot']}", f"  original: owner upload #{s['source'][1:3]}", f"  files: {sizes_txt}", f"  photographer: {s['photographer'] or 'NOT PROVIDED — confirm before launch'}",
+                    f"  photo: {s['url'] or 'NOT PROVIDED — confirm before launch'}", ""]
     for old, new in man.get("text", []):
         assert doc.count(old) == 1, old
         doc = doc.replace(old, new)
@@ -144,7 +155,7 @@ def main():
         return img
     solo = re.sub(r'<picture>.*?</picture>', repl_picture, doc, flags=re.S)
     (DIST / "essences-of-jannah-standalone.html").write_text(solo)
-    print("ok", len(man["slots"]), "images;", "standalone", round(len(solo) / 1e6, 2), "MB")
+    print("ok", filled, "images;", "standalone", round(len(solo) / 1e6, 2), "MB")
 
 
 if __name__ == "__main__":
