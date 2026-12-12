@@ -45,7 +45,10 @@ Facial: Ageless Radiance
   (placeholder — no photo yet)
 
 Facial: Glow on the Go
-  (placeholder — no photo yet)
+  original: owner upload #06
+  files: facial-glow-on-the-go-1800.webp (1800x1200), facial-glow-on-the-go-800.webp (800x533)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
 
 Brows: section image
   original: owner upload #03
@@ -60,7 +63,10 @@ Brows: The Perfect Brow thumbnail
   photo: NOT PROVIDED — confirm before launch
 
 Brows: The Brow Lift thumbnail
-  (placeholder — no photo yet)
+  original: owner upload #22
+  files: brow-lift-323.webp (323x400)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
 
 Brows: The Complete Brow thumbnail
   original: owner upload #01
@@ -87,22 +93,36 @@ Hair & Makeup: Hair Styling
   photo: NOT PROVIDED — confirm before launch
 
 Gallery: Soft glam
-  (placeholder — no photo yet)
+  original: owner upload #14
+  files: gallery-soft-glam-1200.webp (1200x1800), gallery-soft-glam-533.webp (533x800)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
+  NOTE: Product with visible brand name (Rare Beauty): replace before public use.
 
 Gallery: Brow transformation
-  (placeholder — no photo yet)
+  original: owner upload #02
+  files: gallery-brows-1024.webp (1024x682), gallery-brows-800.webp (800x533)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
+  NOTE: iStock watermarked comp, NOT free and NOT Unsplash. Demo only: buy a licence or replace before any public use. Photographer shown on watermark: Roman Choknadiy, iStock ID 1356235084.
 
 Gallery: Post-facial glow
-  (placeholder — no photo yet)
+  original: owner upload #16
+  files: gallery-glow-1200.webp (1200x1800), gallery-glow-533.webp (533x800)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
 
 Gallery: Full glam
-  original: owner upload #16
-  files: gallery-full-glam-1200.webp (1200x1800), gallery-full-glam-533.webp (533x800)
+  original: owner upload #13
+  files: gallery-full-glam-1440.webp (1440x1800), gallery-full-glam-640.webp (640x800)
   photographer: NOT PROVIDED — confirm before launch
   photo: NOT PROVIDED — confirm before launch
 
 Gallery: The facial experience
-  (placeholder — no photo yet)
+  original: owner upload #05
+  files: gallery-facial-1800.webp (1800x1200), gallery-facial-800.webp (800x533)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
 
 Gallery: Hair styling
   original: owner upload #15
@@ -111,7 +131,11 @@ Gallery: Hair styling
   photo: NOT PROVIDED — confirm before launch
 
 Gallery: Laminated brows
-  (placeholder — no photo yet)
+  original: owner upload #17
+  files: gallery-laminated-brows-1024.webp (1024x682), gallery-laminated-brows-800.webp (800x533)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
+  NOTE: iStock watermarked comp, NOT free and NOT Unsplash. Demo only: buy a licence or replace before any public use. Photographer shown on watermark: dimid_86, iStock ID 1456563979.
 
 Gallery: Studio details
   original: owner upload #24
@@ -120,4 +144,8 @@ Gallery: Studio details
   photo: NOT PROVIDED — confirm before launch
 
 Gallery: Client moments
-  (placeholder — no photo yet)
+  original: owner upload #23
+  files: gallery-skincare-1024.webp (1024x683), gallery-skincare-800.webp (800x534)
+  photographer: NOT PROVIDED — confirm before launch
+  photo: NOT PROVIDED — confirm before launch
+  NOTE: iStock watermarked comp, NOT free and NOT Unsplash. Demo only: buy a licence or replace before any public use. Photographer shown on watermark: kzenon, iStock ID 465161243. Also shows a manicure, which is not one of the studio's services.

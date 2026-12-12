@@ -106,12 +106,12 @@
    "slot": "Facial: Glow on the Go",
    "stem": "facial-glow-on-the-go",
    "kind": "card",
-   "alt": "Fresh, minimal spa facial scene",
+   "alt": "Esthetician using a facial wand on a relaxed client",
    "sample": true,
-   "source": "",
+   "source": "u06.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
+   "pos": "45% 40%",
    "label": "Quick, refreshing express facial"
   },
   {
@@ -149,14 +149,20 @@
    "slot": "Brows: The Brow Lift thumbnail",
    "stem": "brow-lift",
    "kind": "thumb",
-   "alt": "Laminated brows brushed upward",
+   "alt": "Glossy, laminated brow close-up",
    "sample": true,
-   "source": "",
+   "source": "u22.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
+   "pos": "50% 50%",
    "row": "Book The Brow Lift, $75, through Instagram",
-   "long": 400
+   "long": 400,
+   "crop": [
+    0.28,
+    0.38,
+    0.68,
+    0.71
+   ]
   },
   {
    "slot": "Brows: The Complete Brow thumbnail",
@@ -217,60 +223,62 @@
    "slot": "Gallery: Soft glam",
    "stem": "gallery-soft-glam",
    "kind": "tile",
-   "alt": "Soft glam makeup in natural light (editorial sample)",
+   "alt": "Soft pink glam makeup with winged liner (editorial sample)",
    "sample": true,
-   "source": "",
+   "source": "u14.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
-   "label": "Soft glam makeup look by Jannah"
+   "pos": "50% 40%",
+   "label": "Soft glam makeup look by Jannah",
+   "note": "Product with visible brand name (Rare Beauty): replace before public use."
   },
   {
    "slot": "Gallery: Brow transformation",
    "stem": "gallery-brows",
    "kind": "tilewide",
-   "alt": "Groomed, shaped brows close-up (editorial sample)",
+   "alt": "Laminated brows being brushed upward (iStock sample)",
    "sample": true,
-   "source": "",
+   "source": "u02.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
-   "label": "Brow transformation by Jannah"
+   "pos": "50% 88%",
+   "label": "Brow transformation by Jannah",
+   "note": "iStock watermarked comp, NOT free and NOT Unsplash. Demo only: buy a licence or replace before any public use. Photographer shown on watermark: Roman Choknadiy, iStock ID 1356235084."
   },
   {
    "slot": "Gallery: Post-facial glow",
    "stem": "gallery-glow",
    "kind": "tile",
-   "alt": "Glowing, dewy skin close-up (editorial sample)",
+   "alt": "Close-up of glowing skin and a shimmering bronze eye (editorial sample)",
    "sample": true,
-   "source": "",
+   "source": "u16.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
+   "pos": "50% 45%",
    "label": "Glowing skin after a facial by Jannah"
   },
   {
    "slot": "Gallery: Full glam",
    "stem": "gallery-full-glam",
    "kind": "tile",
-   "alt": "Lashes and a shimmering bronze eye being finished with a brush (editorial sample)",
+   "alt": "Bold full glam makeup in blue and fuchsia (editorial sample)",
    "sample": true,
-   "source": "u16.jpg",
+   "source": "u13.jpg",
    "photographer": "",
    "url": "",
-   "pos": "50% 45%",
+   "pos": "50% 40%",
    "label": "Full glam makeup look by Jannah"
   },
   {
    "slot": "Gallery: The facial experience",
    "stem": "gallery-facial",
    "kind": "tile",
-   "alt": "Relaxing facial treatment (editorial sample)",
+   "alt": "Black-and-white image of a client during a facial treatment (editorial sample)",
    "sample": true,
-   "source": "",
+   "source": "u05.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
+   "pos": "50% 50%",
    "label": "Facial experience in the studio"
   },
   {
@@ -289,13 +297,14 @@
    "slot": "Gallery: Laminated brows",
    "stem": "gallery-laminated-brows",
    "kind": "tile",
-   "alt": "Brushed-up laminated brows (editorial sample)",
+   "alt": "Brows being shaped with a spoolie in a salon (iStock sample)",
    "sample": true,
-   "source": "",
+   "source": "u17.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
-   "label": "Laminated brows by Jannah"
+   "pos": "50% 50%",
+   "label": "Laminated brows by Jannah",
+   "note": "iStock watermarked comp, NOT free and NOT Unsplash. Demo only: buy a licence or replace before any public use. Photographer shown on watermark: dimid_86, iStock ID 1456563979."
   },
   {
    "slot": "Gallery: Studio details",
@@ -319,13 +328,14 @@
    "slot": "Gallery: Client moments",
    "stem": "gallery-skincare",
    "kind": "tile",
-   "alt": "Skincare detail with serum and soft textures (editorial sample)",
+   "alt": "Manicure in progress in a bright salon (iStock sample)",
    "sample": true,
-   "source": "",
+   "source": "u23.jpg",
    "photographer": "",
    "url": "",
-   "pos": "",
-   "label": "Client moment after a glam appointment"
+   "pos": "50% 50%",
+   "label": "Client moment after a glam appointment",
+   "note": "iStock watermarked comp, NOT free and NOT Unsplash. Demo only: buy a licence or replace before any public use. Photographer shown on watermark: kzenon, iStock ID 465161243. Also shows a manicure, which is not one of the studio's services."
   }
  ],
  "text": [

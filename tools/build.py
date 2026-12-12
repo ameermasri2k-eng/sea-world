@@ -129,7 +129,7 @@ def main():
             doc = doc[:m.start()] + new + doc[m.end():]
         sizes_txt = ", ".join(f"{p.name} ({w}x{h})" for p, w, h in files)
         credits += [f"{s['slot']}", f"  original: owner upload #{s['source'][1:3]}", f"  files: {sizes_txt}", f"  photographer: {s['photographer'] or 'NOT PROVIDED — confirm before launch'}",
-                    f"  photo: {s['url'] or 'NOT PROVIDED — confirm before launch'}", ""]
+                    f"  photo: {s['url'] or 'NOT PROVIDED — confirm before launch'}"] + ([f"  NOTE: {s['note']}"] if s.get("note") else []) + [""]
     for old, new in man.get("text", []):
         assert doc.count(old) == 1, old
         doc = doc.replace(old, new)
